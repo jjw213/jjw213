@@ -14,7 +14,7 @@
 ## 👋 About Me
 
 **🇰🇷 Korean**
-안녕하세요! **프론트엔드**와 **백엔드**를 모두 다루는 **풀스택(Full-Stack)** 개발자 장진우입니다.
+안녕하세요! **프론트엔드**와 **백엔드**를 모두 다루는 **풀스택(Full-Stack)** 개발자 입니다.
 현재 [**이수시스템**](https://www.isusystem.com/kor/index.do)에서 Java 개발자로 일하고 있습니다.
 
 **🇯🇵 Japanese**
